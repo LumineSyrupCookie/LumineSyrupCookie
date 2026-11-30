@@ -1,3 +1,163 @@
+
+<table width="100%">
+<tr>
+<td colspan="2" align="center">
+
+<h1>
+<img src="./assets/icononlysyrups.png" width="100" align="absmiddle" alt="">
+Lumine Syrup Cookie
+</h1>
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2" align="center">
+
+<table align="center" cellpadding="0" cellspacing="0">
+<tr>
+<td align="center" valign="middle">
+<div style="border: 1px solid #888; padding: 5px;">
+<img src="./assets/LumineSyrupCookiefullbody.png" width="240" height="240" style="object-fit: contain;" alt="Lumine Syrup Cookie">
+</div>
+<strong>Base</strong>
+</td>
+
+<td align="center" valign="middle">
+<div style="border: 1px solid #888; padding: 5px;">
+<img src="./assets/Lumine%20with%20accessories.png" width="240" height="240" style="object-fit: contain;" alt="Lumine with accessories">
+</div>
+<strong>Crossbow Wand</strong>
+</td>
+
+<td align="center" valign="middle">
+<div style="border: 1px solid #888; padding: 5px;">
+<img src="./assets/Lumine%20with%20accessories%202.png" width="240" height="240" style="object-fit: contain;" alt="Lumine with accessories 2">
+</div>
+<strong>Wand</strong>
+</td>
+
+
+</td>
+</tr>
+</table>
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2" align="center">
+
+
+
+**Rarity:** <img src="./assets/BeastTierTitle.png" width="150" align="absmiddle" alt="Beast">
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+**Type:**
+<br><img src="./assets/Rangedclassicon.png" width="30" align="absmiddle" alt="Ranged"> Ranged
+
+</td>
+<td width="50%" align="center">
+
+**Position:**
+<br><img src="./assets/Middleclassicon.png" width="30" align="absmiddle" alt="Middle"> Middle
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+**Recommended Toppings:**
+<br>
+<img src="./assets/RaspberryLSCT.png" width="45" alt="Searing Raspberry">
+<img src="./assets/ChocolateLSCT.png" width="45" alt="Swift Chocolate">
+<img src="./assets/JuicyAppleLSCT.png" width="45" alt="Juicy Apple Jelly">
+
+</td>
+<td width="50%" align="center">
+
+**Recommended Stats:**
+<ul>
+<li>Cooldown</li>
+<li>ATK</li>
+<li>Amplify Buff</li>
+<li>DMG Resist</li>
+</ul>
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2" align="center">
+
+**Elements:**
+<br>
+<img src="./assets/Darknessiconelement.png" width="100" align="absmiddle" alt="Darkness">
+<img src="./assets/Poisoniconelement.png" width="80" align="absmiddle" alt="Poison">
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2">
+
+**Pronouns:** She/Her
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2">
+
+**Affiliation:** The Beasts
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2">
+
+**Personality:**
+A playfully chaotic and unpredictable cookie who loves doing things her own way. She's mischievous, outgoing, and sometimes gets herself into trouble, but deep down, she means well. She doesn't always follow the rules and can be a little difficult to read, but she usually has her own reasons for what she does.
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2">
+
+**Relationships:**
+<ul>
+<li><b>Shadow Milk Cookie:</b> A fellow troublemaker whose schemes she happily indulges in. Their shared love for mischief makes them a chaotic duo, though her unpredictable nature can sometimes make his plans even more unpredictable.</li>
+<li><b>Affogato Cookie:</b> She supported his plan to seize the Dark Cacao Kingdom by offering him Mystic Flour Cookie's Soul Jam, helping him pursue his own rise to power.</li>
+</ul>
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2">
+
+**Trivia:**
+<ul>
+<li>Her attack quote, “Occido Lumen!”, is Latin for “I slay the light,” reflecting her association with Darkness.</li>
+<li>Despite being a Ranged-type Cookie, her abilities aren't limited to dealing damage. She can also strengthen her allies, making her a valuable asset to the Beasts.</li>
+<li>Her dual elements, Darkness and Poison, represent two different aspects of her abilities: weakening enemies and supporting her allies through their battles.</li>
+</ul>
+
+</td>
+</tr>
+
+</table>
+
+
+
 <h1 align="center"><b>HELLO!! THIS IS MY CUSTOM COOKIE RUN KINGDOM PLUSHIES AND MORE COMING SOON!!! Yes they're accurate cookie sized.</b></h1>
 <div align="center">
   <img src="./assets/myplushcollection1.png" width="100%" alt="My Plush Collection">
