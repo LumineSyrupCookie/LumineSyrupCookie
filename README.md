@@ -144,12 +144,39 @@ A playfully chaotic and unpredictable cookie who loves doing things her own way.
 <tr>
 <td colspan="2">
 
+**Lore:**
+During the war against Dark Enchantress Cookie, Shadow Milk Cookie stumbled upon something rather unusual while traveling beyond dimensions: a demonic spirit known as Shooting Star, the Dream Demon.
+With his extensive knowledge allowing him to traverse dimensions, Shadow Milk Cookie was the only Cookie capable of venturing beyond the boundaries of his own world in search of an extraordinary ingredient for his next masterpiece.
+What began as an encounter with an unfamiliar spirit soon turned into a lengthy conversation filled with amusement, mischief, and unpredictable chaos.
+Shadow Milk was thoroughly entertained by Shooting Star's personality. However, his amusement eventually gave way to something more calculating.
+He sensed the immense potential hidden within her energy.
+Seeing an opportunity, Shadow Milk offered Shooting Star a chance to temporarily experience what it was like to become a Cookie.
+Naturally, there was a catch.
+His promise of a temporary transformation was nothing more than a carefully crafted lie. His actual intention was to create a permanent new Beast Cookie, one powerful enough to take over Silent Salt Cookie's former position within his group.
+And knowing full well that he was a traitor himself, Shadow Milk had no intention of allowing his little experiment to remain temporary.
+
+**Soul Jam:**
+
+Lumine Syrup Cookie's Soul Jam possesses a distinctive appearance, divided between dark, corrupted sections and a glowing pink outline.
+
+Black sections represent the corruption and instability spreading throughout the Soul Jam.
+
+Glowing pink outlines indicate its unstable nature and the unusual energy contained within.
+
+The half-star crown resembles milkcrown flowers, symbolizing Shadow Milk Cookie's dominance and influence over her.
+
+Thus, she becomes the "Beast of Infestation," bearing the "Light of Infestation."
+-------------------------------------------------------------------------------------------------------------------
+Although its corrupted aspect is considerably more dominant, her Soul Jam is still a complete Soul Jam.
+Its Virtue is actually "Evolution", something that remains unknown throughout first time events..
+
 **Trivia:**
 <ul>
 <li>Her attack quote, “Occido Lumen!”, is Latin for “I slay the light,” reflecting her association with Darkness.</li>
 <li>Despite being a Ranged-type Cookie, her abilities aren't limited to dealing damage. She can also strengthen her allies, making her a valuable asset to the Beasts.</li>
 <li>Her dual elements, Darkness and Poison, represent two different aspects of her abilities: weakening enemies and supporting her allies through their battles.</li>
 </ul>
+
 
 </td>
 </tr>
