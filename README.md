@@ -149,11 +149,11 @@ A playfully chaotic and unpredictable cookie who loves doing things her own way.
 
 **Lore:**
 During the war against Dark Enchantress Cookie, Shadow Milk Cookie stumbled upon something rather unusual while traveling beyond dimensions: a demonic spirit known as Shooting Star, the Dream Demon.
-With his extensive knowledge allowing him to traverse dimensions, Shadow Milk Cookie was the only Cookie capable of venturing beyond the boundaries of his own world in search of an extraordinary ingredient for his next masterpiece.
+With his extensive knowledge allowing him to traverse dimensions, Shadow Milk Cookie was the only cookie capable of venturing beyond the boundaries of his own world in search of an extraordinary ingredient for his next masterpiece.
 What began as an encounter with an unfamiliar spirit soon turned into a lengthy conversation filled with amusement, mischief, and unpredictable chaos.
 Shadow Milk was thoroughly entertained by Shooting Star's personality. However, his amusement eventually gave way to something more calculating.
 He sensed the immense potential hidden within her energy.
-Seeing an opportunity, Shadow Milk offered Shooting Star a chance to temporarily experience what it was like to become a Cookie.
+Seeing an opportunity, Shadow Milk offered Shooting Star a chance to temporarily experience what it was like to become a cookie.
 Naturally, there was a catch.
 His promise of a temporary transformation was nothing more than a carefully crafted lie. His actual intention was to create a permanent new Beast Cookie, one powerful enough to take over Silent Salt Cookie's former position within his group.
 And knowing full well that he was a traitor himself, Shadow Milk had no intention of allowing his little experiment to remain temporary.
@@ -174,7 +174,7 @@ Its Virtue is actually "Evolution", something that remains unknown throughout fi
   <li>Her name Lumine Syrup Cookie is an idea by Shadow Milk Cookie to make her match other Beasts </li>
     <li>She comes from another dimension and a world that is already destructed by its own doom, keep in mind 70k+ years passed in it</li>
 <li>Her attack quote, “Occido Lumen!”, is Latin for “I slay the light,” reflecting her association with Darkness.</li>
-<li>Despite being a Ranged-type Cookie, her abilities aren't limited to dealing damage. She can also strengthen her allies, making her a valuable asset to the Beasts.</li>
+<li>Despite being a Ranged-type cookie, her abilities aren't limited to dealing damage. She can also strengthen her allies, making her a valuable asset to the Beasts.</li>
 <li>Her dual elements, Darkness and Poison, represent two different aspects of her abilities: weakening enemies and supporting her allies through their battles.</li>
 <li>Her Soul Jam isn't baked by a TRUE WITCH, so it remains unstable unlike original main 5</li>
 <li>She debates about whether staying as a cookie forever or not, mostly leaning to the side where she doesn't wish to remain as a cookie forever..</li>
