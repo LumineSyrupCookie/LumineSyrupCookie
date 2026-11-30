@@ -134,7 +134,7 @@ A playfully chaotic and unpredictable cookie who loves doing things her own way.
 
 **Relationships:**
 <ul>
-<li><b>Shadow Milk Cookie:</b> A fellow troublemaker whose schemes she happily indulges in. Their shared love for mischief makes them a chaotic duo, though her unpredictable nature can sometimes make his plans even more unpredictable.</li>
+<li><b>Shadow Milk Cookie:</b> A fellow troublemaker whose schemes she happily indulges in. Their shared love for mischief makes them a chaotic duo, though her unpredictable nature can sometimes make his plans even more unpredictable, sometimes they will disagree with each other at times and it's expected..</li>
 <li><b>Affogato Cookie:</b> She supported his plan to seize the Dark Cacao Kingdom by offering him Mystic Flour Cookie's Soul Jam, helping him pursue his own rise to power.</li>
 </ul>
 
