@@ -177,7 +177,7 @@ Its Virtue is actually "Evolution", something that remains unknown throughout fi
 <li>She debates about whether staying as a cookie forever or not, mostly leaning to the side where she doesn't wish to remain as a cookie forever..</li>
 </ul>
 
-**Costumes:**
+**List of Confirmed Costumes:**
 
 - **The Temporary Truth for Deceit** - Epic [LIMITED TIME]
 
