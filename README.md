@@ -124,7 +124,7 @@ Lumine Syrup Cookie
 <td colspan="2">
 
 **Personality:**
-A playfully chaotic and unpredictable cookie who loves doing things her own way. She's mischievous, outgoing, and sometimes gets herself into trouble, but deep down, she means well. She doesn't always follow the rules and can be a little difficult to read, but she usually has her own reasons for what she does.
+A playfully chaotic and unpredictable cookie who loves doing things her own way. She's mischievous, outgoing, and sometimes gets herself into trouble, but deep down, she means well. She doesn't always follow the rules and can be a little difficult to read, but she usually has her own reasons for what she does. She is never flawless, in fact she is very much flawed and messed up things in past so many times.
 
 </td>
 </tr>
