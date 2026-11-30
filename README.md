@@ -156,13 +156,9 @@ His promise of a temporary transformation was nothing more than a carefully craf
 And knowing full well that he was a traitor himself, Shadow Milk had no intention of allowing his little experiment to remain temporary.
 
 **Soul Jam:**
-
 Lumine Syrup Cookie's Soul Jam possesses a distinctive appearance, divided between dark, corrupted sections and a glowing pink outline.
-
 Black sections represent the corruption and instability spreading throughout the Soul Jam.
-
 Glowing pink outlines indicate its unstable nature and the unusual energy contained within.
-
 The half-star crown resembles milkcrown flowers, symbolizing Shadow Milk Cookie's dominance and influence over her.
 
 Thus, she becomes the "Beast of Infestation," bearing the "Light of Infestation."
@@ -172,6 +168,8 @@ Its Virtue is actually "Evolution", something that remains unknown throughout fi
 
 **Trivia:**
 <ul>
+  <li>Her name Lumine Syrup Cookie is an idea by Shadow Milk Cookie to make her match other Beasts </li>
+    <li>She comes from another dimension and a world that is already destructed by its own doom, keep in mind 70k+ years passed in it</li>
 <li>Her attack quote, “Occido Lumen!”, is Latin for “I slay the light,” reflecting her association with Darkness.</li>
 <li>Despite being a Ranged-type Cookie, her abilities aren't limited to dealing damage. She can also strengthen her allies, making her a valuable asset to the Beasts.</li>
 <li>Her dual elements, Darkness and Poison, represent two different aspects of her abilities: weakening enemies and supporting her allies through their battles.</li>
