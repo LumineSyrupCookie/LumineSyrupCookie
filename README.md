@@ -173,6 +173,9 @@ Its Virtue is actually "Evolution", something that remains unknown throughout fi
 <li>Her attack quote, “Occido Lumen!”, is Latin for “I slay the light,” reflecting her association with Darkness.</li>
 <li>Despite being a Ranged-type Cookie, her abilities aren't limited to dealing damage. She can also strengthen her allies, making her a valuable asset to the Beasts.</li>
 <li>Her dual elements, Darkness and Poison, represent two different aspects of her abilities: weakening enemies and supporting her allies through their battles.</li>
+<li>Her Soul Jam isn't baked by a TRUE WITCH, so it remains unstable unlike original main 5</li>
+<li>She debates about whether staying as a cookie forever or not, mostly leaning to the side where she doesn't wish to remain as a cookie forever..</li>
+
 </ul>
 
 
