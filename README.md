@@ -137,8 +137,9 @@ A playfully chaotic and unpredictable cookie who loves doing things her own way.
 
 **Relationships:**
 <ul>
-<li><b>Shadow Milk Cookie:</b> A fellow troublemaker whose schemes she happily indulges in. Their shared love for mischief & theatrics makes them a chaotic duo, though her unpredictable nature can sometimes make his plans even more unpredictable, sometimes they will disagree with each other at times and it's expected..</li>
+<li><b>Shadow Milk Cookie:</b> A fellow troublemaker whose schemes she happily indulges in. Their shared love for mischief & theatrics makes them a chaotic duo, though her unpredictable nature can sometimes make his plans even more unpredictable. They may disagree with each other from time to time, which is only expected.</li>
 <li><b>Affogato Cookie:</b> She supported his plan to seize the Dark Cacao Kingdom by offering him Mystic Flour Cookie's Soul Jam, helping him pursue his own rise to power.</li>
+<li><b>Eternal Sugar Cookie:</b> Eternal Sugar Cookie notices how passionate and determined Lumine Syrup Cookie is, reminding her a lot of Hollyberry Cookie. She finds her fiery personality rather amusing and interesting, especially since Lumine is quite different from her own carefree nature. She sometimes likes to tease her, but can't help noticing how strong-willed she can be. Both seems to have more stable relationship than Hollyberry Cookie does with Eternal Sugar Cookie however.</li>
 </ul>
 
 </td>
