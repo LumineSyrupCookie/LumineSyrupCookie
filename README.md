@@ -386,6 +386,13 @@ Its Virtue is actually "Evolution", something that remains unknown throughout fi
     <a href="https://github.com/AnnoyingAhni">@AnnoyingAhni</a>
   </sub>
 </td>
+  <tr>
+  <td align="center">
+    <img src="./assets/time-shadowicon.png" width="100" alt="TimeShadow">
+  </td>
+  <td><strong>Time Shadow Cookie - CookieRun: Kingdom</strong></td>
+  <td><sub><a href="https://github.com/Hey1tzAtlas">@Hey1tzAtlas</a></sub></td>
+</tr>
   </td>
 </tr>
 
