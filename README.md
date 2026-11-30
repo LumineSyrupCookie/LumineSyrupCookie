@@ -183,7 +183,9 @@ Its Virtue is actually "Evolution", something that remains unknown throughout fi
 
 - **Comet of the Milk River** - Legendary
 
-- **Shooting Star of the Show** - Epic
+- **From Wrong Dimension** - Epic
+
+- **Shooting Star of the Show** - Legendary
 
 - **A Royal's Ascending** - Legendary
 
