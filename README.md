@@ -1,4 +1,7 @@
-
+</p>
+<p align="center">
+<img src="https://visitor-badge.laobi.icu/badge?page_id=LumineSyrupCookie.visitor-badge&left_text=COOKIES&left_color=%23ee16fe&right_color=%2312c4af&height=30" alt="visitor badge"/>
+</p>
 <table width="100%">
 <tr>
 <td colspan="2" align="center">
@@ -395,10 +398,6 @@ Its Virtue is actually "Evolution", something that remains unknown throughout fi
 
 <p align="center">
   <img src="./assets/MOOLKY.png" alt="Moolky">
-</p>
-<p align="center">
-<img src="https://visitor-badge.laobi.icu/badge?page_id=LumineSyrupCookie.visitor-badge&left_text=BUDGIES&left_color=%23ee16fe&right_color=%2312c4af&height=30" alt="visitor badge"/>
-</p> 
 <table align="center">
   <tr>
     <td align="center">
