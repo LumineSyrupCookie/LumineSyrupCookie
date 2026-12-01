@@ -396,10 +396,17 @@ Its Virtue is actually "Evolution", something that remains unknown throughout fi
 </tr>
 
 <td align="center">
-    <img src="./assets/sorbet-sharkicon.png" width="100" alt="TimeShadow">
+    <img src="./assets/sorbet-sharkicon.png" width="100" alt="Shark">
   </td>
   <td><strong>Sorbet Shark Cookie - CookieRun: Kingdom</strong></td>
   <td><sub><a href="https://github.com/canariboo">@canariboo</a></sub></td>
+</tr>
+
+<td align="center">
+    <img src="./assets/boucheaelcookieicon.png" width="100" alt="Boucheael">
+  </td>
+  <td><strong>Bouchéael Cookie - CookieRun: Kingdom</strong></td>
+  <td><sub><a href="https://github.com/FAILUREFORLIFE">@FAILUREFORLIFE</a></sub></td>
 </tr>
   </td>
 </tr>
