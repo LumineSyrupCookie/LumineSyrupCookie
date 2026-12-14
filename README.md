@@ -194,11 +194,15 @@ Its Virtue is actually "Evolution", something that remains unknown throughout fi
 
 - **From Wrong Dimension** - Epic
 
-- **Shooting Star of the Show** - Legendary
-
 - **A Royal's Ascending** - Legendary
 
 - **Virtue of the Everlasting Star** - Legendary
+- 
+-------------------------------------------------------------
+
+- **List of Confirmed Spin-Off Forms:**
+
+- - **Shooting Star of the Show** - Not just a Kingdom costume anymore, Ovensmash exclusive form!
 
 
 </td>
