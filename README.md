@@ -197,7 +197,7 @@ Its Virtue is actually "Evolution", something that remains unknown throughout fi
 - **A Royal's Ascending** - Legendary
 
 - **Virtue of the Everlasting Star** - Legendary
-- 
+
 -------------------------------------------------------------
 
 - **List of Confirmed Spin-Off Forms:**
