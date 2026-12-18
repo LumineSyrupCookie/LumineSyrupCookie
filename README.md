@@ -1,4 +1,4 @@
-# You will too crumble onto your knees like I have did once, twice, thrice. Then truth will come out, the truth of things I have left behind long time ago to be sealed into depths of abyss.
+# You will too crumble onto your knees like I have did once, twice, thrice. Then truth will come out, the truth of things I have left behind long time ago to be sealed into depths of abyss. The cookie you decided to burn down was changed all along, wanted to begin with a clean page, the page you tore apart piece by piece, because you believe they are still the same person from back then.. 
 
 </p>
 <p align="center">
