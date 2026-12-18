@@ -1,4 +1,5 @@
 # You will too crumble onto your knees like I have did once, twice, thrice. Then truth will come out, the truth of things I have left behind long time ago to be sealed into depths of abyss. The cookie you decided to burn down was changed all along, wanted to begin with a clean page, the page you tore apart piece by piece, because you believe they are still the same person from back then.. 
+"do you believe that even the worst person can change?" No.. It doesn't seem to work Sans, I'm sorry. It doesn't seem like that at all. They won't.
 
 </p>
 <p align="center">
