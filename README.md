@@ -1,4 +1,4 @@
-# You will too crumble onto your knees like I have did once, twice, thrice.
+# You will too crumble onto your knees like I have did once, twice, thrice. Then truth will come out, the truth of things I have left behind long time ago to be sealed into depths of abyss.
 
 </p>
 <p align="center">
